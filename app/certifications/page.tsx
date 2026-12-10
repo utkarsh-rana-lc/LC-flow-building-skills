@@ -133,7 +133,7 @@ export default function CertificationsPage() {
                 rel="noopener noreferrer"
                 className="inline-flex flex-shrink-0 items-center justify-center gap-2 rounded-full bg-[#5E8E2E] px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#4A7A24] hover:shadow-md"
               >
-                View Guide in Notion
+                View Guide
                 <ArrowRight />
               </a>
             </div>

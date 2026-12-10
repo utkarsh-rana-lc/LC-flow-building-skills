@@ -4,18 +4,18 @@
 
 export const certificationLinks = {
   notionGuideUrl:
-    "https://limechat.notion.site/LimeChat-Certification-Programme-3d6d792cd6c7803ea5c7f919892c0db9",
+    "https://docs.limechat.ai/s/general/p/certification-programme-full-guide-rvZF2ySEqR",
 
   l0NotionUrl:
-    "https://limechat.notion.site/LEVEL-0-3d7d792cd6c7800ab9aadc1e0ba1eae3",
+    "https://docs.limechat.ai/s/general/p/level-0-GXiopZ6mNH",
   l1NotionUrl:
-    "https://limechat.notion.site/LEVEL-1-3d7d792cd6c780eba4b9f7187504a205",
+    "https://docs.limechat.ai/s/general/p/level-1-cefWKL9ZDv",
   l2NotionUrl:
-    "https://limechat.notion.site/LEVEL-2-3d7d792cd6c780cd9c12fc1fa8d804e1",
+    "https://docs.limechat.ai/s/general/p/level-2-jKQBuizOBW",
   l3NotionUrl:
-    "https://limechat.notion.site/LEVEL-3-3d7d792cd6c780639e02d5761607e559",
+    "https://docs.limechat.ai/s/general/p/level-3-XgA31cO4zJ",
   l4NotionUrl:
-    "https://limechat.notion.site/Level-4-3d7d792cd6c78013a850da0dbb2b3d85",
+    "https://docs.limechat.ai/s/general/p/level-4-TUq7JZfs7z",
 
   l0SubmissionUrl:
     "https://docs.google.com/forms/d/1TcRqYdU0sOwcjR64c8c00J2JRf0mu4osGpkzchtoOjc/viewform",
