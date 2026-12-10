@@ -173,7 +173,7 @@ export default function CertificationsPage() {
             {/* Callout */}
             <div className="mt-6 rounded-xl border border-[#DCE8D2] bg-[#EAF4DD] p-6">
               <h3 className="text-sm font-semibold text-[#4A7A24]">
-                Why go to the Notion guide?
+                Why go to the LimeDocs guide?
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-[#5E8E2E]">
                 The complete certification guide contains the detailed
